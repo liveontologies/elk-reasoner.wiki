@@ -47,7 +47,6 @@ The following example program demonstrates how to use ELK to classify an ontolog
 
 ```java
 
-```
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.*;
 import org.semanticweb.owlapi.reasoner.InferenceType;
@@ -103,7 +102,6 @@ public class Example {
     }
 }
 ```
-```
 
 Assuming that $elk-owlapi is the path to the directory that was extracted from the elk-owlapi zip file, and $owlapi is the path to your installation of OWL API, then the above program can be compiled by executing the command
 
@@ -138,25 +136,25 @@ For printing log messages, ELK is using the [Apache log4j library](http://loggin
 
 The easiest way to disable all or some of ELK messages is to lift the logging threshold. By default, the threshold is set to `WARN`, which means that all warning, and error messages are going to be printed. To disable all ELK logging messages completely, just add the following line somewhere before ELK is used:
 
-```
+```java
 Logger.getLogger("org.semanticweb.elk").setLevel(Level.OFF);
 ```
 
 Instead of disabling all messages, one can leave only the error messages:
 
-```
+```java
 Logger.getLogger("org.semanticweb.elk").setLevel(Level.ERROR);
 ```
 
 One can also have a more fine-grained control of messages depending on the components they come from. For example, the following disables warning messages only within the indexing component (which is used when the ontology is loaded into ELK):
 
-```
+```java
 Logger.getLogger("org.semanticweb.elk.reasoner.indexing").setLevel(Level.ERROR);
 ```
 
 Disabling warning messages completely is may not be an ideal solution. In order to keep such messages, but do not pollute the standard output, one can configure, e.g., that all such messages are printed into a text files. This can be done as follows:
 
-```
+```java
 Logger logger = Logger.getRootLogger(); // this is the most general logger used to print all messages
 logger.removeAllAppenders(); // we remove all appenders registered with this logger
 FileAppender fa = new FileAppender(); // let us define an appender that prints messages to a file

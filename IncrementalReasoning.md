@@ -36,7 +36,6 @@ Incremental reasoning is enabled by default when using ELK via both the OWL API 
 
 ```java
 
-```
 OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
 
 // Load your ontology
@@ -67,5 +66,4 @@ reasoner.precomputeInferences(InferenceType.CLASS_HIERARCHY);
 
 // Terminate the worker threads used by the reasoner.
 reasoner.dispose();
-```
 ```

@@ -30,8 +30,6 @@ You don't have to declare **all** classes but it never hurts to do so. Declarati
 
 A small example:
 
-```xml
-
 ```
 Ontology(
 Declaration(Class(:A))
@@ -43,7 +41,6 @@ EquivalentClasses(:B :C)
 SubClassOf(:A :D)
 SubClassOf(:A :E)
 )
-```
 ```
 
 More examples can be found in:

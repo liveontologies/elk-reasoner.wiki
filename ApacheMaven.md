@@ -8,7 +8,7 @@ ELK and all its components are developed using [Apache Maven](http://maven.apach
 
 For example to use ELK, through the [OWL API](http://owlapi.sourceforge.net) reasoner interface, add the following dependency to your Maven project configuration:
 
-```
+```xml
 <dependency> 
    <groupId>org.semanticweb.elk</groupId> 
    <artifactId>elk-owlapi</artifactId> 

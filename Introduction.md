@@ -8,6 +8,6 @@ For further information, please see the navigation items on the left.
 
 ## Feedback ##
 
-ELK is currently under heavy development and we welcome feedback from users. Bugs and wishes can be reported via the [issue list](http://code.google.com/p/elk-reasoner/issues/list). Note, however, that ELK supports only some [OWL features](OwlFeatures) and [reasoning tasks](ReasoningTasks), so there is  no need to report bugs related to these known limitations. You can also check the latest [nightly builds](GettingElk) to see if your bug has been already fixed.
+ELK is currently under heavy development and we welcome feedback from users. Bugs and wishes can be reported via the [issue list](https://github.com/live-ontologies/elk-reasoner/issues). Note, however, that ELK supports only some [OWL features](OwlFeatures) and [reasoning tasks](ReasoningTasks), so there is  no need to report bugs related to these known limitations. You can also check the latest [nightly builds](GettingElk) to see if your bug has been already fixed.
 
 For further feedback and questions, you are also welcome to [contact the authors](Contact).

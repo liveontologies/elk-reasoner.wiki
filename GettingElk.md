@@ -27,4 +27,4 @@ We provide nightly builds of ELK. These are work in progress and may not functio
 
 ## Downloading the Source Code ##
 
-The source code of ELK is publicly available from the project [GIT repository](http://code.google.com/p/elk-reasoner/source/checkout). This repository is a mirrored from the [ELK github repository](https://github.com/klinovp/elk) which is used by the ELK developers. You can clone the sources from there or make a pull request.
+The source code of ELK is publicly available from the project [GIT repository](https://github.com/live-ontologies/elk-reasoner). This repository is a mirrored from the [ELK github repository](https://github.com/klinovp/elk) which is used by the ELK developers. You can clone the sources from there or make a pull request.

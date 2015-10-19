@@ -45,7 +45,7 @@ Support for data literals is still preliminary. In particular, the lexical-value
 
 ## Supported syntactic forms ##
 
-ELK contains a parser for [OWL Functional-Style Syntax](http://www.w3.org/TR/owl2-syntax/), and can read according files from the [command line](ElkCommandLine.md). Ontologies in other formats can be used via the [OWL API bindings](ElkOwlApi.md) or the [Protégé plugin](ElkProtege.md).
+ELK contains a parser for [OWL Functional-Style Syntax](http://www.w3.org/TR/owl2-syntax/), and can read according files from the [command line](ElkCommandLine). Ontologies in other formats can be used via the [OWL API bindings](ElkOwlApi) or the [Protégé plugin](ElkProtege).
 
 ## Corresponding description logic expressivity ##
 

@@ -1,7 +1,7 @@
 **An open PhD/Post-Doc position in Ontology Reasoning is available at the University of Ulm. [Click here for further details.](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.090/Ausschreibungen/MA-Stellen/2015-54.engl.pdf)**
 
 
-ELK is an ontology reasoner with the goal of supporting the [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) profile. For further information, please see the [ELK online documentation](Introduction.md).
+ELK is an ontology reasoner with the goal of supporting the [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) profile. For further information, please see the [ELK online documentation](Introduction).
 
 ## Downloads ##
 
@@ -9,9 +9,9 @@ The ELK reasoner can be downloaded in various ways, depending on the desired usa
 
 File releases of ELK are published as ZIP files and can be found in the [Maven Central](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/). The latest stable version is 0.4.2. There are currently three forms of packaged releases:
 
-  * [elk-distribution-0.4.2-owlapi-library.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-owlapi-library.zip) provides a package for using ELK from [OWL API](ElkOwlApi.md).
-  * [elk-distribution-0.4.2-protege-plugin.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-protege-plugin.zip) provides a package for using ELK as a [Protégé plugin](ElkProtege.md).
-  * [elk-distribution-0.4.2-standalone-executable.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-standalone-executable.zip) provides a package for using ELK as a standalone tool that is controlled via a [command line client](ElkCommandLine.md).
+  * [elk-distribution-0.4.2-owlapi-library.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-owlapi-library.zip) provides a package for using ELK from [OWL API](ElkOwlApi).
+  * [elk-distribution-0.4.2-protege-plugin.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-protege-plugin.zip) provides a package for using ELK as a [Protégé plugin](ElkProtege).
+  * [elk-distribution-0.4.2-standalone-executable.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-standalone-executable.zip) provides a package for using ELK as a standalone tool that is controlled via a [command line client](ElkCommandLine).
 
 Please see the [Getting ELK](https://code.google.com/p/elk-reasoner/wiki/GettingElk) page for more information and links to the previous versions.
 

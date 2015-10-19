@@ -19,5 +19,5 @@
   * [Adding Reasoning Tests](Testing)
   * [Elk Release Workflow](ElkReleaseWorkflow)
 * Feedback
-  * Report a Bug
+  * [Report a Bug](https://github.com/live-ontologies/elk-reasoner/issues)
   * [Contact](Contact)

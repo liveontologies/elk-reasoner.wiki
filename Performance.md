@@ -4,7 +4,7 @@ High performance in [standard reasoning tasks](ReasoningTasks) is the primary go
 
 ## Experimental Results ##
 
-Initial versions of ELK illustrated a very good performance on standard [ontologies](TestOntologies) such as [SNOMED CT](http://www.ihtsdo.org/) which could be classified in under 5 sec on a laptop. For detailed performance results, please refer to the publications on the [main page](http://code.google.com/p/elk-reasoner/).
+Initial versions of ELK illustrated a very good performance on standard [ontologies](TestOntologies) such as [SNOMED CT](http://www.ihtsdo.org/) which could be classified in under 5 sec on a laptop. For detailed performance results, please refer to the publications on the [main page](Home).
 
 ## How to Measure ELK Performance ##
 

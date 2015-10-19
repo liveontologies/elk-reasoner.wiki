@@ -13,7 +13,6 @@ Prior to version 0.4.0 and for more efficient querying involving several complex
 # Using OWL API #
 ```java
 
-```
 import org.semanticweb.elk.owlapi.ElkReasonerFactory;
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.IRI;
@@ -85,7 +84,6 @@ public class QueryingUnnamedClassExpressions {
     reasoner.dispose();
   }
 }
-```
 ```
 
 # Command-Line Client #

@@ -1,6 +1,3 @@
-**An open PhD/Post-Doc position in Ontology Reasoning is available at the University of Ulm. [Click here for further details.](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.090/Ausschreibungen/MA-Stellen/2015-54.engl.pdf)**
-
-
 ELK is an ontology reasoner with the goal of supporting the [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) profile. For further information, please see the [ELK online documentation](Introduction).
 
 ## Downloads ##

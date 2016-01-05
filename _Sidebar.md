@@ -17,6 +17,7 @@
 * ELK Developer Pages
   * [ELK Java API](ElkJavaDoc)
   * [Adding Reasoning Tests](Testing)
+  * [Code Conventions and Best Practices](CodeConventions)
   * [Elk Release Workflow](ElkReleaseWorkflow)
 * Feedback
   * [Report a Bug](https://github.com/live-ontologies/elk-reasoner/issues)

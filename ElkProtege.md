@@ -4,7 +4,7 @@ A plugin is available for using ELK in the [Protégé](http://protege.stanford.e
 
 ## Installation ##
 
-The plugin requires [Protégé 4.1](http://protege.stanford.edu/download/registered.html#p4.1) or later to run. To install, simply download and unzip the most recent version of the elk-protege package from the [download section](http://code.google.com/p/elk-reasoner/downloads/list), and place the file `org.semanticweb.elk.jar` in the `plugins` directory of your Protégé installation.
+The plugin requires Protégé 5.0 beta 21 or later to run. To install, simply download and unzip the most recent version of the elk-protege package from the [Getting ELK](GettingElk) page, and place the file `org.semanticweb.elk.jar` in the `plugins` directory of your Protégé installation.
 
 ## Supported Features ##
 

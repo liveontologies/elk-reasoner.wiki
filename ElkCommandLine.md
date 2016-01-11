@@ -4,7 +4,7 @@ ELK can be invoked via a simple command line interface that is provided by the E
 
 ## Installation ##
 
-To use the command line client, it suffices to download and unzip the most recent version of elk-standalone from the [download section](http://code.google.com/p/elk-reasoner/downloads/list).
+To use the command line client, it suffices to download and unzip the most recent version of elk-standalone from the [Getting ELK](GettingElk) page.
 
 ## Running the Command-Line Client ##
 

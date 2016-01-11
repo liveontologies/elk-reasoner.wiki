@@ -16,6 +16,6 @@ For example to use ELK, through the [OWL API](http://owlapi.sourceforge.net) rea
 </dependency> 
 ```
 
-See also [how to use ELK from OWL API](http://code.google.com/p/elk-reasoner/wiki/ElkOwlApi).
+See also [how to use ELK from OWL API](ElkOwlApi).
 
 For further information about the Maven artifacts of ELK, please refer to the automatically generated [ELK Maven documentation](http://elk.semanticweb.org/maven/latest/).

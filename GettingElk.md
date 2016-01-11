@@ -4,11 +4,11 @@ The ELK reasoner can be downloaded in various ways, depending on the desired usa
 
 ## File Releases ##
 
-File releases of ELK are published as ZIP files and can be found in the [Maven Central](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/). The latest stable version is 0.4.2. There are currently three forms of packaged releases:
+File releases of ELK are published as ZIP files and can be found in the [Maven Central](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/). The latest stable version is 0.4.3. There are currently three forms of packaged releases:
 
-  * [elk-distribution-0.4.2-owlapi-library.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-owlapi-library.zip) provides a package for using ELK from [OWL API](ElkOwlApi).
-  * [elk-distribution-0.4.2-protege-plugin.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-protege-plugin.zip) provides a package for using ELK as a [Protégé plugin](ElkProtege).
-  * [elk-distribution-0.4.2-standalone-executable.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.2/elk-distribution-0.4.2-standalone-executable.zip) provides a package for using ELK as a standalone tool that is controlled via a [command line client](ElkCommandLine).
+  * [elk-distribution-0.4.3-owlapi-library.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.3/elk-distribution-0.4.3-owlapi-library.zip) provides a package for using ELK from [OWL API](ElkOwlApi).
+  * [elk-distribution-0.4.3-protege-plugin.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.3/elk-distribution-0.4.3-protege-plugin.zip) provides a package for using ELK as a [Protégé plugin](ElkProtege).
+  * [elk-distribution-0.4.3-standalone-executable.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.3/elk-distribution-0.4.3-standalone-executable.zip) provides a package for using ELK as a standalone tool that is controlled via a [command line client](ElkCommandLine).
 
 Previous releases can also be found at the [Maven Central](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/) or on the [Downloads](https://code.google.com/p/elk-reasoner/downloads/list) page.
 
@@ -27,4 +27,4 @@ We provide nightly builds of ELK. These are work in progress and may not functio
 
 ## Downloading the Source Code ##
 
-The source code of ELK is publicly available from the project [GIT repository](https://github.com/live-ontologies/elk-reasoner). This repository is a mirrored from the [ELK github repository](https://github.com/klinovp/elk) which is used by the ELK developers. You can clone the sources from there or make a pull request.
+The source code of ELK is publicly available from the project [GIT repository](https://github.com/live-ontologies/elk-reasoner). You can clone the sources from there or make a pull request.

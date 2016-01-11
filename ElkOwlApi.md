@@ -4,7 +4,7 @@ ELK provides a partial implementation of the [OWL API](http://owlapi.sourceforge
 
 ## Installation ##
 
-Download and extract the most recent version of the zipped elk-owlapi from the [download section](http://code.google.com/p/elk-reasoner/downloads/list). Add elk-owlapi.jar and all .jar files in the directory lib to your java class path. Of course, you will also need the OWL API itself, which can be downloaded from [here](http://owlapi.sourceforge.net/download.html).
+Download and extract the most recent version of the zipped elk-owlapi from the [Getting ELK](GettingElk) page. Add elk-owlapi.jar and all .jar files in the directory lib to your java class path. Of course, you will also need the OWL API itself, which can be downloaded from [here](https://sourceforge.net/projects/owlapi/files/).
 
 ## Usage ##
 

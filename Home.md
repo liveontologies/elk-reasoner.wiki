@@ -2,15 +2,18 @@ ELK is an ontology reasoner with the goal of supporting the [OWL 2 EL](http://ww
 
 ## Downloads ##
 
-The ELK reasoner can be downloaded in various ways, depending on the desired usage.
+The latest version of ELK reasoner can be downloaded from [here](https://github.com/liveontologies/elk-reasoner/releases/latest).
+Older versions can be found on the [release page](https://github.com/liveontologies/elk-reasoner/releases).
 
-File releases of ELK are published as ZIP files and can be found in the [Maven Central](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/). The latest stable version is 0.4.3. There are currently three forms of packaged releases:
+The released binaries come in three forms:
 
-  * [elk-distribution-0.4.3-owlapi-library.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.3/elk-distribution-0.4.3-owlapi-library.zip) provides a package for using ELK from [OWL API](ElkOwlApi).
-  * [elk-distribution-0.4.3-protege-plugin.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.3/elk-distribution-0.4.3-protege-plugin.zip) provides a package for using ELK as a [Protégé plugin](ElkProtege).
-  * [elk-distribution-0.4.3-standalone-executable.zip](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/0.4.3/elk-distribution-0.4.3-standalone-executable.zip) provides a package for using ELK as a standalone tool that is controlled via a [command line client](ElkCommandLine).
+  * **elk-distribution-X.Y.Z-owlapi-library.zip** provides a package for using ELK from [OWL API](ElkOwlApi).
+  * **elk-distribution-X.Y.Z-protege-plugin.zip** provides a package for using ELK as a [Protégé plugin](ElkProtege).
+  * **elk-distribution-X.Y.Z-standalone-executable.zip** provides a package for using ELK as a standalone tool that is controlled via a [command line client](ElkCommandLine).
 
-Please see the [Getting ELK](GettingElk) page for more information and links to the previous versions.
+**The last version supporting OWL API 3 and Protege 4 is 0.4.2! ELK Reasoner 0.4.3 and newer works with OWL API 4 and Protege 5 and newer.**
+
+Please see the [Getting ELK](GettingElk) page for more information.
 
 ## Publications ##
 

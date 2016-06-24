@@ -19,6 +19,7 @@
   * [Adding Reasoning Tests](Testing)
   * [Code Conventions and Best Practices](CodeConventions)
   * [Elk Release Workflow](ElkReleaseWorkflow)
+  * [Building with Old Java Versions](Building-with-Old-Java-Versions)
 * Feedback
   * [Report a Bug](https://github.com/live-ontologies/elk-reasoner/issues)
   * [Contact](Contact)

@@ -1,0 +1,1 @@
+Temporarily use [Maven Toolchain Plugin](https://maven.apache.org/guides/mini/guide-using-toolchains.html). This includes adding the `toolchains.xml` file to the local `${user.home}/.m2` directory. This file points to JVM-s that are available on the particular computer where the project is built, so it does not make much sense including this plugin in the POM permanently.

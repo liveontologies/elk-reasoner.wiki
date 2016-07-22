@@ -137,19 +137,19 @@ For printing log messages, ELK is using the [Apache log4j library](http://loggin
 The easiest way to disable all or some of ELK messages is to lift the logging threshold. By default, the threshold is set to `WARN`, which means that all warning, and error messages are going to be printed. To disable all ELK logging messages completely, just add the following line somewhere before ELK is used:
 
 ```java
-Logger.getLogger("org.semanticweb.elk").setLevel(Level.OFF);
+LogManager.getLogger("org.semanticweb.elk").setLevel(Level.OFF);
 ```
 
 Instead of disabling all messages, one can leave only the error messages:
 
 ```java
-Logger.getLogger("org.semanticweb.elk").setLevel(Level.ERROR);
+LogManager.getLogger("org.semanticweb.elk").setLevel(Level.ERROR);
 ```
 
 One can also have a more fine-grained control of messages depending on the components they come from. For example, the following disables warning messages only within the indexing component (which is used when the ontology is loaded into ELK):
 
 ```java
-Logger.getLogger("org.semanticweb.elk.reasoner.indexing").setLevel(Level.ERROR);
+LogManager.getLogger("org.semanticweb.elk.reasoner.indexing").setLevel(Level.ERROR);
 ```
 
 Disabling warning messages completely is may not be an ideal solution. In order to keep such messages, but do not pollute the standard output, one can configure, e.g., that all such messages are printed into a text files. This can be done as follows:

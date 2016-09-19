@@ -43,7 +43,7 @@ precomputeInfereces
 
 ## Example ##
 
-The following example program demonstrates how to use ELK to classify an ontology through OWL API. The program closely follows the example ["Saving Inferred Axioms"](http://owlapi.svn.sourceforge.net/viewvc/owlapi/v3/trunk/examples/src/main/java/org/coode/owlapi/examples/Example11.java?view=markup) from OWL API.
+The following example program demonstrates how to use ELK to classify an ontology through OWL API. The program roughly follows the example ["Saving Inferred Axioms"](https://github.com/owlcs/owlapi/blob/version4/contract/src/test/java/org/semanticweb/owlapi/examples/Examples.java#L1129) from OWL API.
 
 ```java
 
@@ -90,11 +90,10 @@ public class Example {
 	OWLOntology infOnt = outputOntologyManager.createOntology();
 	InferredOntologyGenerator iog = new InferredOntologyGenerator(reasoner,
 			gens);
-	iog.fillOntology(outputOntologyManager, infOnt);
+	iog.fillOntology(outputOntologyManager.getOWLDataFactory(), infOnt);
 
 	// Save the inferred ontology.
 	outputOntologyManager.saveOntology(infOnt,
-			new OWLFunctionalSyntaxOntologyFormat(),
 			IRI.create((new File("path to result").toURI())));
 
 	// Terminate the worker threads used by the reasoner.

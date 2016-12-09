@@ -2,7 +2,7 @@
 
 This page lists some projects that use ELK for classification of OWL EL ontologies. [Let us know](Contact) if you use ELK in your project, we would be happy to mention it here.
 
-  * [Aber-OWL](http://aber-owl.net/aber-owl/) is a framework for ontology-based access to biological data.
+  * [Aber-OWL](http://aber-owl.net) is a framework for ontology-based access to biological data.
   * [Brain](http://loopasam.github.io/Brain/) a Java library to easily build and query OWL ontologies and knowledge bases.
   * The [Galaxy Project](http://galaxy.psu.edu/) is an open, web-based platform for data intensive biomedical research.
   * [Gene Ontology](http://www.geneontology.org) is formal ontology that represents over 40,000 biological concepts describing how genes encode biological functions at the molecular, cellular and tissue system levels.

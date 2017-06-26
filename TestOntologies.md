@@ -8,7 +8,7 @@ Various ontologies for testing EL reasoners can be found on the Web.
 
   * [ANATOMY](https://elk-reasoner.googlecode.com/files/SNOMED-anatomy2012EL.zip) is an experimental remodeling of the ‘body structure’ hierarchy of SNOMED CT using role composition axioms.
 
-  * The [EL version of GALEN](http://code.google.com/p/condor-reasoner/downloads/detail?name=EL-GALEN.owl&can=2&q=) was obtained from the version 7 of [CO-ODE GALEN](http://data.bioontology.org/ontologies/GALEN/submissions/1/download?apikey=8b5b7825-538d-40e0-9e9e-5ab9274a9aeb) by removing all inverse role, functional role, and role chain axioms.
+  * The [EL version of GALEN](http://code.google.com/p/condor-reasoner/downloads/detail?name=EL-GALEN.owl&can=2&q=) was obtained from the version 7 of [CO-ODE GALEN](https://bioportal.bioontology.org/ontologies/GALEN) by removing all inverse role, functional role, and role chain axioms.
 
   * Versions 7 and 8 of GALEN with non-regular role composition axioms can be obtained at [Open-GALEN](http://www.opengalen.org/sources/sources.html).
 

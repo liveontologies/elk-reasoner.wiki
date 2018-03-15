@@ -22,17 +22,7 @@ For further information about the Maven artifacts of ELK, please refer to the au
 
 ## Development Snapshot Builds ##
 
-You can build your project with a snapshot build of ELK if you specify ELK's snapshot version in your Maven project configuration:
-
-```xml
-<dependency> 
-   <groupId>org.semanticweb.elk</groupId> 
-   <artifactId>elk-owlapi</artifactId> 
-   <version>0.5.0-SNAPSHOT</version> 
-</dependency> 
-```
-
-This will not work alone, because by default Maven searches for artifacts in the central repository that does not contain snapshots. You also need to specify ELK's snapshot repository in your POM file:
+To use the development builds of ELK, you need to add a sonatype snapshot repository to your Maven project configuration:
 
 ```xml
 <repositories>
@@ -47,4 +37,24 @@ This will not work alone, because by default Maven searches for artifacts in the
       </snapshots>
    </repository>
 </repositories>
+```
+
+When this is done, one can use snapshot versions of ELK. For example, put the following in order to use ELK with OWL API 5.x:
+
+```xml
+<dependency> 
+   <groupId>org.semanticweb.elk</groupId> 
+   <artifactId>elk-owlapi5</artifactId> 
+   <version>0.5.0-SNAPSHOT</version> 
+</dependency> 
+```
+
+For OWL API 4.x, use this dependency instead:
+
+```xml
+<dependency> 
+   <groupId>org.semanticweb.elk</groupId> 
+   <artifactId>elk-owlapi4</artifactId> 
+   <version>0.5.0-SNAPSHOT</version> 
+</dependency> 
 ```

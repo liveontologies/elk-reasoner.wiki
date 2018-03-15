@@ -21,6 +21,7 @@ Previous releases can also be found at the [Maven Central](http://repo1.maven.or
 
 We provide snapshot builds of ELK. These are work in progress and may not function as reliably as regular releases. However, if you discover a bug, you can check the latest build to see if it has been already fixed.
 
-  * [Protege Plugin](http://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution&c=protege-plugin&e=zip&v=LATEST) latest build
-  * [OWL API Library](http://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution&c=owlapi-library&e=zip&v=LATEST) latest build
-  * [Standalone Executable](http://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution&c=standalone-executable&e=zip&v=LATEST) latest build
+  * [Protege Plugin](https://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution-protege&e=zip&v=LATEST) latest build
+  * [OWL API 4.x Library](https://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution-owlapi4&e=zip&v=LATEST) latest build
+  * [OWL API 5.x Library](https://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution-owlapi5&e=zip&v=LATEST) latest build
+  * [Standalone Executable](https://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution-cli&e=zip&v=LATEST) latest build

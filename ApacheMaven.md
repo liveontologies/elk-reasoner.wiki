@@ -43,9 +43,9 @@ When this is done, one can use snapshot versions of ELK. For example, put the fo
 
 ```xml
 <dependency> 
-   <groupId>org.semanticweb.elk</groupId> 
+   <groupId>com.github.liveontologies</groupId> 
    <artifactId>elk-owlapi5</artifactId> 
-   <version>0.5.0-SNAPSHOT</version> 
+   <version>5.0.0-SNAPSHOT</version> 
 </dependency> 
 ```
 
@@ -53,8 +53,8 @@ For OWL API 4.x, use this dependency instead:
 
 ```xml
 <dependency> 
-   <groupId>org.semanticweb.elk</groupId> 
+   <groupId>com.github.liveontologies</groupId> 
    <artifactId>elk-owlapi4</artifactId> 
-   <version>0.5.0-SNAPSHOT</version> 
+   <version>5.0.0-SNAPSHOT</version> 
 </dependency> 
 ```

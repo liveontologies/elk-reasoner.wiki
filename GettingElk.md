@@ -15,7 +15,7 @@ The released binaries come in three forms:
 
 **The last version supporting OWL API 3 and Protege 4 is 0.4.2! ELK Reasoner 0.4.3 and newer works with OWL API 4 and Protege 5 and newer.**
 
-Previous releases can also be found at the [Maven Central](http://repo1.maven.org/maven2/org/semanticweb/elk/elk-distribution/).
+Previous releases can also be found at the [Maven Central](https://mvnrepository.com/artifact/org.semanticweb.elk/elk-reasoner).
 
 ## Development Snapshot Builds ##
 

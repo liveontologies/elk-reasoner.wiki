@@ -1,12 +1,12 @@
 # Using ELK with Apache Maven #
 
-ELK and all its components are developed using [Apache Maven](http://maven.apache.org/). Starting from version 0.3.1, ELK and all its programming libraries are available from the [Maven Central Repository](http://search.maven.org). The `GroupId` of ELK is:
+ELK and all its components are developed using [Apache Maven](https://maven.apache.org/). Starting from version 0.3.1, ELK and all its programming libraries are available from the [Maven Central Repository](https://central.sonatype.com). The `GroupId` of ELK is:
 
 ```
  org.semanticweb.elk
 ```
 
-For example to use ELK, through the [OWL API](http://owlapi.sourceforge.net) reasoner interface, add the following dependency to your Maven project configuration:
+For example to use ELK, through the [OWL API](https://owlcs.github.io/owlapi/) reasoner interface, add the following dependency to your Maven project configuration:
 
 ```xml
 <dependency> 

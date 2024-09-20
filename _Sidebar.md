@@ -12,6 +12,7 @@
   * [ELK in Snow Owl](SnowOwl)
   * [Apache Maven](ApacheMaven)
   * [Querying Complex Classes](QueryingComplexClasses)
+  * [Extracting the Canonical Model](Extracting-the-Canonical-Model)
   * [Test Ontologies](TestOntologies)
   * [Projects that Use ELK](Projects)
 * ELK Developer Pages
